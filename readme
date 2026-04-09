@@ -1,0 +1,19 @@
+# Titanic Data Preprocessing
+# Steps Performed:
+- Data loading and exploration
+- Handling missing values
+- Encoding categorical variables
+- Feature scaling
+- Outlier detection and removal
+
+# Tools Used:
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+# Dataset:
+Titanic Dataset (Kaggle)
+link=Dataset: https://www.kaggle.com/datasets/yasserh/titanic-dataset
